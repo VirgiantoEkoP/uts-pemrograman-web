@@ -1,0 +1,94 @@
+:root {
+    --bg-body: #e0e5ec;
+    --bg-calc: #f1f3f6;
+    --grad-display: linear-gradient(135deg, #ffcc33, #e91e63);
+    --text-exp: #ffffff;
+    --text-res: rgba(255, 255, 255, 0.7);
+    --btn-shadow: 6px 6px 12px #babecc, -6px -6px 12px #ffffff;
+    --btn-num-bg: #ffffff;
+    --btn-op-bg: #f1f3f6;
+    --text-btn: #444;
+}
+
+body.dark-mode {
+    --bg-body: #222;
+    --bg-calc: #2d2d2d;
+    --grad-display: #1a1a1a;
+    --text-exp: #ffffff;
+    --text-res: #888;
+    --btn-shadow: 5px 5px 10px #1a1a1a, -2px -2px 10px #3a3a3a;
+    --btn-num-bg: #333;
+    --btn-op-bg: #2d2d2d;
+    --text-btn: #ccc;
+}
+
+body {
+    background-color: var(--bg-body);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    transition: 0.4s;
+}
+
+.calculator {
+    width: 320px;
+    background: var(--bg-calc);
+    padding: 25px;
+    border-radius: 40px;
+    box-shadow: 15px 15px 30px rgba(0,0,0,0.1);
+}
+
+.display {
+    background: var(--grad-display);
+    height: 160px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 20px;
+    margin-bottom: 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.theme-toggle { position: absolute; top: 15px; left: 15px; }
+#toggleBtn { background: none; border: none; cursor: pointer; font-size: 1.2rem; }
+
+.expression { font-size: 2.2rem; color: var(--text-exp); word-break: break-all; }
+.result { font-size: 1.2rem; color: var(--text-res); margin-top: 5px; }
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.btn {
+    height: 60px;
+    border: none;
+    border-radius: 18px;
+    background: var(--btn-op-bg);
+    box-shadow: var(--btn-shadow);
+    font-size: 1.2rem;
+    color: var(--text-btn);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-num { background: var(--btn-num-bg); font-weight: bold; }
+.btn-red { color: #ff5e57; }
+
+.btn-equal {
+    background: linear-gradient(135deg, #ff9f43, #ff6b6b);
+    color: white;
+    font-weight: bold;
+    box-shadow: 4px 4px 10px rgba(255, 107, 107, 0.3);
+}
+
+.btn:active {
+    box-shadow: inset 4px 4px 8px rgba(0,0,0,0.1);
+    transform: scale(0.98);
+}

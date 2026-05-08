@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Neumorphism Aktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+    <div class="calculator">
+        <div style="background-color: #eee; text-align: center; padding: 5px;">
+            <h3 style="padding-bottom: 0; margin-bottom: 0;">NIM : 221011400609</h3>
+            <p style="margin:0; padding-top: 10px; padding-bottom: 10px;">Nama : Virgianto Eko Prasetyo</p>
+        </div>
+      
+        <div class="display">
+            <div class="theme-toggle">
+                <button id="toggleBtn">🌙</button>
+            </div>
+            <div class="expression" id="expression">0</div>
+            <div class="result" id="result"></div>
+        </div>
+
+        <div class="keypad">
+            <button class="btn btn-red" onclick="clearAll()">AC</button>
+            <button class="btn" onclick="append('(')">(</button>
+            <button class="btn" onclick="append(')')">)</button>
+            <button class="btn" onclick="append('%')">%</button>
+
+            <button class="btn btn-num" onclick="append('7')">7</button>
+            <button class="btn btn-num" onclick="append('8')">8</button>
+            <button class="btn btn-num" onclick="append('9')">9</button>
+            <button class="btn" onclick="append('/')">÷</button>
+
+            <button class="btn btn-num" onclick="append('4')">4</button>
+            <button class="btn btn-num" onclick="append('5')">5</button>
+            <button class="btn btn-num" onclick="append('6')">6</button>
+            <button class="btn" onclick="append('*')">×</button>
+
+            <button class="btn btn-num" onclick="append('1')">1</button>
+            <button class="btn btn-num" onclick="append('2')">2</button>
+            <button class="btn btn-num" onclick="append('3')">3</button>
+            <button class="btn" onclick="append('-')">-</button>
+
+            <button class="btn" onclick="toggleSign()">+/-</button>
+            <button class="btn btn-num" onclick="append('0')">0</button>
+            <button class="btn" onclick="append('.')">.</button>
+            <button class="btn" onclick="append('+')">+</button>
+
+            <button class="btn btn-equal" onclick="calculate()" style="grid-column: span 4;">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
